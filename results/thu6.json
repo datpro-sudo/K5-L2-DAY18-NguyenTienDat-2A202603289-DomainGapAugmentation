@@ -1,0 +1,97 @@
+{
+  "name": "thu6",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giữ cấu hình thu5 và giảm freeze từ 10 xuống 4 để mở khóa tầng đặc trưng P3/P4 (layer 4 và 6) giúp phát hiện người đi bộ và ô tô nhỏ ở xa tốt hơn.",
+    "real": 3,
+    "synth": {
+      "count": 90,
+      "night": 0,
+      "rain": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.3,
+      "translate": 0.1,
+      "scale": 0.3,
+      "mosaic": 0.3
+    },
+    "offline": {
+      "copies": 2,
+      "apply_to": "real",
+      "paste_person": 3,
+      "paste_car": 1,
+      "brightness": 0.15,
+      "contrast": 0.15
+    },
+    "iterations": 800,
+    "imgsz": 640,
+    "freeze": 4
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 90,
+    "augmented": 60
+  },
+  "device": "0",
+  "train_seconds": 198,
+  "labels": "bf26620798b9",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 7,
+        "fp": 16,
+        "ap50": 22.0,
+        "recall": 29.2,
+        "precision": 30.4
+      },
+      "car": {
+        "support": 102,
+        "tp": 68,
+        "fp": 14,
+        "ap50": 71.6,
+        "recall": 66.7,
+        "precision": 82.9
+      },
+      "all": {
+        "support": 126,
+        "tp": 75,
+        "fp": 30,
+        "ap50": 46.8,
+        "recall": 59.5,
+        "precision": 71.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 91.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 3,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 94.1
+      }
+    }
+  }
+}

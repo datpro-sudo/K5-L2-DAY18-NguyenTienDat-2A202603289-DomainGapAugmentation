@@ -1,0 +1,81 @@
+{
+  "name": "thu1",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Trộn 30 ảnh thật với 200 ảnh synthetic ban ngày (đã lọc bỏ 13 ảnh lỗi qua synth_exclude.txt) để bù mẫu person và xem AP50 thật có tăng so với real_only không.",
+    "real": 1,
+    "synth": {
+      "count": 200,
+      "night": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 132,
+  "labels": "bf26620798b9",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 4,
+        "fp": 5,
+        "ap50": 31.5,
+        "recall": 16.7,
+        "precision": 44.4
+      },
+      "car": {
+        "support": 102,
+        "tp": 57,
+        "fp": 17,
+        "ap50": 63.8,
+        "recall": 55.9,
+        "precision": 77.0
+      },
+      "all": {
+        "support": 126,
+        "tp": 61,
+        "fp": 22,
+        "ap50": 47.6,
+        "recall": 48.4,
+        "precision": 73.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 99.8,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 45,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 93.8,
+        "precision": 97.8
+      }
+    }
+  }
+}

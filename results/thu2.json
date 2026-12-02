@@ -1,0 +1,81 @@
+{
+  "name": "thu2",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giảm synth.count từ 200 xuống 100 (giữ bộ lọc ngày và synth_exclude.txt) để giảm độ lệch sang miền mô phỏng và kiểm tra xem Recall, AP50 thật có tăng hơn thu1 không.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 131,
+  "labels": "bf26620798b9",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 6,
+        "fp": 4,
+        "ap50": 32.1,
+        "recall": 25.0,
+        "precision": 60.0
+      },
+      "car": {
+        "support": 102,
+        "tp": 62,
+        "fp": 18,
+        "ap50": 68.6,
+        "recall": 60.8,
+        "precision": 77.5
+      },
+      "all": {
+        "support": 126,
+        "tp": 68,
+        "fp": 22,
+        "ap50": 50.3,
+        "recall": 54.0,
+        "precision": 75.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 3,
+        "ap50": 99.6,
+        "recall": 96.2,
+        "precision": 89.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 3,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 94.0
+      }
+    }
+  }
+}

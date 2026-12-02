@@ -1,0 +1,21 @@
+{
+  "note": "Giữ cấu hình trộn của thu2 (30 thật + 100 synth ngày đã lọc) và bật augmentation đơn giản (fliplr, HSV, translate, scale) để tăng đa dạng tỷ lệ kích thước và màu sắc.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

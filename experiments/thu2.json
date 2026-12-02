@@ -1,0 +1,14 @@
+{
+  "note": "Giảm synth.count từ 200 xuống 100 (giữ bộ lọc ngày và synth_exclude.txt) để giảm độ lệch sang miền mô phỏng và kiểm tra xem Recall, AP50 thật có tăng hơn thu1 không.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

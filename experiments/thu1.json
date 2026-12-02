@@ -1,0 +1,14 @@
+{
+  "note": "Trộn 30 ảnh thật với 200 ảnh synthetic ban ngày (đã lọc bỏ 13 ảnh lỗi qua synth_exclude.txt) để bù mẫu person và xem AP50 thật có tăng so với real_only không.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "night": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
